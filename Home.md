@@ -1,1 +1,1 @@
-Welcome to the NagonBot.py wiki!
+Welcome to the nagonbot wiki!
