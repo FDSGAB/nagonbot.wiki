@@ -44,11 +44,30 @@ install_requires =
 ### More about `[metadata]`
 
 Here's a small list of possible tags and what kind of information goes on them:
-- `name`: pretty straightforward. Put the name of your project here (just like the example below)
+- `name`: pretty straightforward. Put the name of your project here (just like the example below).
 ```cfg 
 name = projectname
 ```
-
+- `version`: here you should put the current version to be releasead of your program e.g. 1.0.0, 2.6.4 and so on. The conventions to label your versions can be found at (put link here of the norm). Follow the example below (N is a whole number non negative).
+```cfg 
+version = N.N.N
+```
+- `author`: write here the name of the author of the package. If it has multiple authors, you should probably separate the names with comma's. Look at the example below.
+```cfg 
+author = singleauthor
+```
+or
+```cfg
+author = multiple, authors, for, the, package
+```
+- `maintainer`: same as author but for the maintainers of the package. See below for examples. 
+```cfg 
+maintainer = singlmaintainer
+```
+or
+```cfg
+maintainer = multiple, maintainers, for, the, package
+```
 
 
 ### More about `[options]`
