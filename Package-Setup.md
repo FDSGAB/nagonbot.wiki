@@ -43,7 +43,7 @@ install_requires =
 ```
 ### More about `[metadata]`
 
-Here's a small list of possible tags and what kind of information goes on them:
+Here's a small list of possible `[metadata]` tags and what kind of information goes on them:
 - `name`: pretty straightforward. Put the name of your project here (just like the example below).
 ```cfg 
 name = projectname
@@ -83,7 +83,37 @@ long_description = write here a really long description of your project
 
 
 ### More about `[options]`
+```cfg
+[options]
+packages = find:
+python_requires = >=3.7, <4
+include_package_data = True
+install_requires =
+    keras
+    numpy
+    selenium
+```
 
+Here's a small list of possible `[options]` tags and what kind of information goes on them:
+- `packages`: (CHECK!!!) the packages label serves to identify which parts of your project are going to be part of the package. For this label, you may write the command `find:` for the package to be automatically identified (I believe that in order for this to work, your project should be well organized). I have no information about what else you can put in this label.
+```cfg 
+packages = find:
+```
+- `python_requires`: this label's purpose is to define which versions of Python support your package. Depending on some specific things, your package may not work on every Python distribution. Here you can use Python Comparison Operators like ==, >=, < and so on. I believe you can also use a comma to add a new restriction.
+```cfg 
+python_requires = >=3.8
+```
+- `include_package_data`: this label is used as a bolean to state wheter or not the package builder should include include in the package data files like .png, .csv, .wav and so on. I don't believe it's needed if you don't have any file of this kind in your project, however, if you have, it **MUST** be set to True.
+```cfg 
+include_package_data = True
+```
+- `install_requires`: here you should list all the libraries that your package is dependent on. I think that the Python Comparison Operators should also work here.
+```cfg 
+install_requires =
+        numpy
+        tensorflow
+        pygame
+```
 
 ## setup.py
 
