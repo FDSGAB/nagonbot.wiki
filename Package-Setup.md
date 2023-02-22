@@ -68,6 +68,18 @@ or
 ```cfg
 maintainer = multiple, maintainers, for, the, package
 ```
+- `description`: in this field, add a brief description of your project. It'll be often showe just below your project's name. Example:
+```cfg 
+description = package that is/does something
+```
+- `long_description`: also pretty obvious. Here you should make a more detailed description of your project. So, you can use your project's README.md to make this description more in depth and appealing (to you may also write a srting like the other fields if you want. To use a file in the .cfg file write `file: filname.fileextension`. Example:
+```cfg 
+long_description = file: README.md
+```
+or
+```cfg
+long_description = write here a really long description of your project
+```
 
 
 ### More about `[options]`
