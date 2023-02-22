@@ -87,3 +87,15 @@ long_description = write here a really long description of your project
 
 ## setup.py
 
+## MANIFEST.in
+
+The MANIFEST.in file is used to tell the package builder which files (beside the .py ones) you want to be a part of the package. 
+In the case of the nagonbot project, the MANIFEST.in file tells the package builder that the SpeechPatterns.csv, the LICENSE.md, the README.md and the requirements.txt files should go with the package (but I don't think my setup recognizes these files, so just the csv file is built inside the project.
+
+## Manipulation of files inside a package
+
+Unfortunately, the files inside the package cannot be accessed the same way you would normally do inside your project's folder. They need to be read in a special way.
+This special way consists of using the importlib and io libraries.
+
+As for now I don't understand fully how to manipulate these files. This is why I only put in the SpeechPatterns.csv file inside the package. I know that a .csv file can be read using the resources.open_text() function from the importlib.
+
