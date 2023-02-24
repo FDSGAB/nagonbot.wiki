@@ -44,3 +44,9 @@ The songs available inside the bot are the following:
 - [竜宮城](https://dova-s.jp/bgm/download16515.html)
 
 - [低音忠実性](https://dova-s.jp/bgm/play16551.html)
+
+## Voice
+
+The voice function is pretty simple. It takes every string regarding nagonbot's speech and uses the Google Translate voice to read it, using the gTTS library.
+
+In previous versions, the bot used the pytts3 library. However, for it to work, you would need the Japanese language installed in your machine. In order to avoid making this function useless to everyone without Japanese in their machines, I chose to bind this function to the user's internet connection instead.
