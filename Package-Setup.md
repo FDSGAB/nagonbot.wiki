@@ -11,16 +11,15 @@ The setup.cfg file for nagonbot can be seen bellow. Notice that you ***don't*** 
 ```cfg
 [metadata]
 name  = nagonbot
-version = 1.0.0
+version = 1.0.9
 author = Gabriel Fioravante Di Sciascio (FDSGAB)
 maintainer = Gabriel Fioravante Di Sciascio (FDSGAB)
 description = Japanese Chatbot
 long_description = file: README.md
-license = LICENSE.txt
+license = LICENSE
 license_content_type = text/markdown
 long_description_content_type = text/markdown
 url = https://github.com/FDSGAB/nagonbot
-python_requires = >=3.7
 classifiers =
     Development Status :: 3 - Alpha
     Environment :: Console
@@ -34,14 +33,44 @@ keywords = python, chatbot, japanese, nagon, bot, artificial intelligence, virtu
 
 [options]
 packages = find:
-python_requires = >=3.7, <4
+python_requires = >=3.8
 include_package_data = True
-install_requires =
-    keras
+install_requires = 
     numpy
+    keras
     selenium
+    pygame
+    tensorflow
+
+
+[options.packages.find]
+exclude =
+    tests*
+    docs*
 ```
 ### More about `[metadata]`
+```cfg
+[metadata]
+name  = nagonbot
+version = 1.0.9
+author = Gabriel Fioravante Di Sciascio (FDSGAB)
+maintainer = Gabriel Fioravante Di Sciascio (FDSGAB)
+description = Japanese Chatbot
+long_description = file: README.md
+license = LICENSE
+license_content_type = text/markdown
+long_description_content_type = text/markdown
+url = https://github.com/FDSGAB/nagonbot
+classifiers =
+    Development Status :: 3 - Alpha
+    Environment :: Console
+    License :: OSI Approved :: MIT License
+    Intended Audience :: End Users/Desktop
+    Intended Audience :: Developers
+    Programming Language :: Python :: 3
+    Operating System :: Microsoft :: Windows
+keywords = python, chatbot, japanese, nagon, bot, artificial intelligence, virtual assistant
+```
 
 Here's a small list of possible `[metadata]` tags and what kind of information goes on them:
 - `name`: pretty straightforward. Put the name of your project here (just like the example below).
@@ -81,6 +110,7 @@ or
 long_description = write here a really long description of your project
 ```
 
+***
 
 ### More about `[options]`
 ```cfg
@@ -115,7 +145,24 @@ install_requires =
         pygame
 ```
 
+***
+
+### More about `[options.packages.find]`
+```cfg
+[options.packages.find]
+exclude =
+    tests*
+    docs*
+```
+
 ## setup.py
+
+The setup.py file should be minimal, since all the configurations were declared in the setup.cfg and pyproject.toml files.
+```python
+from setuptools import setup
+
+setup()
+```
 
 ## MANIFEST.in
 
