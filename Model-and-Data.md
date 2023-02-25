@@ -17,7 +17,7 @@ The database.db file contains the same table as the SpeechPatterns.csv file, how
 
 This is the most important data file because it is the data file used in the model creation and training. It contains every subject that I included in the bot place under the 'tag' tag and every pattern and response that the bot should look out for and answer accordingly.
 
-Note that this is the same dataset structure used in the intents.json file in [Neural Nine](https://github.com/NeuralNine)'s chatbot project called [neuralintens](https://github.com/NeuralNine/neuralintents)
+Note that this is the same dataset structure used in the intents.json file in [Neural Nine](https://github.com/NeuralNine)'s chatbot project called [neuralintents](https://github.com/NeuralNine/neuralintents)
 
 
 ## Model
