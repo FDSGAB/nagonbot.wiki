@@ -1,4 +1,4 @@
-Since I had a very hard time trying to make a package that works (which still has many problems), I decided to record some processes and troubles that I found along the way.
+Since I had a very hard time trying to make a package that works (which still has many problems), I decided to record some processes and troubles that I found along the way. Basic information about how to setup your python package can be found here: https://packaging.python.org/en/latest/tutorials/packaging-projects/
 
 # Python Packages
 
